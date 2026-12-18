@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
@@ -12,4 +12,4 @@ img{width:100%;max-width:540px;display:block;margin:0 auto}
 <div id="sc"><small>シリアルコード</small><b id="scv"></b></div>
 <div id="c"></div>
 <script>(function(){var m=location.search.match(/[?&]c=([A-Za-z0-9-]{1,16})/);if(m){document.getElementById("scv").textContent=m[1].toUpperCase();document.getElementById("sc").style.display="block";}})();function t(){var d=new Date(),p=function(n){return('0'+n).slice(-2)};document.getElementById('c').textContent=(d.getMonth()+1)+'/'+d.getDate()+' '+p(d.getHours())+':'+p(d.getMinutes())+':'+p(d.getSeconds());}t();setInterval(t,1000);</script>
-</body></html>
+<script>(function(){var m=location.search.match(/[?&]c=([A-Za-z0-9-]{1,16})/);if(!m)return;try{fetch("https://docs.google.com/forms/d/e/1FAIpQLSc4WfTHr5Xib9FCBGM-_kd7iA-qzlUb6qN0Pfu3UQUimHNGcQ/formResponse",{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"entry.1054017335="+encodeURIComponent(m[1].toUpperCase())+"&entry.9000860="+encodeURIComponent(location.pathname.split("/").pop().replace(".html",""))}).catch(function(){});}catch(e){}})();</script></body></html>
