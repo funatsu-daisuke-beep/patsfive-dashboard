@@ -82,6 +82,7 @@
     box-shadow: 0 2px 8px rgba(0,0,0,.06);
     transition: transform .2s, box-shadow .2s;
   }
+  .quick-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .quick-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(233,96,3,.18); }
   .qc-top { height: 5px; background: var(--accent); flex-shrink: 0; }
   .qc-inner { padding: 12px 14px 10px; flex: 1; display: flex; flex-direction: column; gap: 5px; }
@@ -234,6 +235,14 @@
         <span class="qc-title">応募キャンペーン管理台帳</span>
       </div>
       <div class="qc-foot"><span>2026シーズン</span><span class="qc-arr">→</span></div>
+    </a>
+    <a class="quick-card" href="https://docs.google.com/spreadsheets/d/1lZ-ijwoTSRBJ5rfQN_A1r0YTYgUlmFuK4rXv9cBqw74/edit?usp=sharing" target="_blank" rel="noopener">
+      <div class="qc-top"></div>
+      <div class="qc-inner">
+        <span class="qc-label">TICKET</span>
+        <span class="qc-title">招待チケット使用数サマリ</span>
+      </div>
+      <div class="qc-foot"><span>試合別の使用枚数</span><span class="qc-arr">→</span></div>
     </a>
   </div>
 
